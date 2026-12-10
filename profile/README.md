@@ -23,11 +23,14 @@ Each dataset repository includes a `DOWNLOAD.md` describing:
 - any notes needed to reproduce the packaged statistics and samples
 
 ## Reproducible dataset packaging
-To reproduce a dataset repository in this organization, start from:
+To package a dataset the same way as the repositories in this organization, start from:
 
 - Template: [dataset-template](https://github.com/large-road-damage-datalake/dataset-template)
+- Submissions: [dataset-submissions](https://github.com/large-road-damage-datalake/dataset-submissions)
 
-It provides the same folder structure and scripts used to generate metadata, stats, and sample visualizations, along with validation helpers.
+The template provides the same folder structure and scripts used to generate metadata, stats, and sample visualizations from one configuration file, along with validation and submission checks.
+
+To add your dataset to the datalake, build its package with the template and open a pull request on `dataset-submissions`. After automatic checks and a maintainer's review, it gets its own repository and appears on [lrddb.dev](https://lrddb.dev). The dataset must be downloadable straight from a public link, with no request form or agreement.
 
 ## Trust signals
 - **Licensing & attribution** are surfaced in each dataset repository.
