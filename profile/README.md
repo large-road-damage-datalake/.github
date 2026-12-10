@@ -27,6 +27,7 @@ To package a dataset the same way as the repositories in this organization, star
 
 - Template: [dataset-template](https://github.com/large-road-damage-datalake/dataset-template)
 - Submissions: [dataset-submissions](https://github.com/large-road-damage-datalake/dataset-submissions)
+- Guidelines: [CONTRIBUTING.md](https://github.com/large-road-damage-datalake/.github/blob/main/CONTRIBUTING.md)
 
 The template provides the same folder structure and scripts used to generate metadata, stats, and sample visualizations from one configuration file, along with validation and submission checks.
 
