@@ -13,6 +13,8 @@ New dataset work should follow the organization template repository:
 
 - [`dataset-template`](https://github.com/large-road-damage-datalake/dataset-template)
 
+To add a dataset to the database, build its package with the template and open a pull request on [`dataset-submissions`](https://github.com/large-road-damage-datalake/dataset-submissions), whose README explains the steps.
+
 ## Expectations for dataset repositories
 Keep publication-facing artifacts consistent, complete, and reproducible:
 
